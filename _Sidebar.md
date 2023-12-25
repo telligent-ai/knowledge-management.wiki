@@ -1,3 +1,3 @@
-## This should be a sidebar
+## Telligent SaaS Platform
 
-![test google image](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
+![Telexpress Logo](https://www.telexpress.com/wp-content/uploads/2022/01/Telexpress_Logo_B-1024x239.png)
